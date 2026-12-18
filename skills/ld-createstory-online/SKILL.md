@@ -1,13 +1,22 @@
 ---
 name: ld-createstory-online
 description: "Write, revise, and polish Chinese stories, scripts, spoken/TTS monologues, character dialogues, letters, and public copy with strict register control, anonymization, and anti-cliche self-audits. Progressive on-demand loading: skip entirely during pure coding/ops tasks; load ONLY references/dev-writing-helper.md when improving human readability of code comments, Git commits, PRs, or changelogs without injecting literary context."
-version: 0.1.0
+version: 0.1.1
 author: "LD (LastDream / 最后的梦)"
 license: "CC-BY-SA-4.0; scripts: AGPL-3.0-only"
-platforms: [linux, macos, windows]
+platforms:
+  - linux
+  - macos
+  - windows
 metadata:
   hermes:
-    tags: [storytelling, scriptwriting, copywriting, polishing, dialogue, dev-writing]
+    tags:
+      - storytelling
+      - scriptwriting
+      - copywriting
+      - polishing
+      - dialogue
+      - dev-writing
 ---
 
 # LD CreateStory Online
@@ -24,7 +33,7 @@ metadata:
 |---|---|---|
 | **0 档 · 不触发** | 纯算法实现、修 Bug、环境运维、配置排查，且无对外文本或可读性润色需求 | **不加载任何参考文档**，保持零上下文占用。 |
 | **1 档 · 轻量工程辅助** | 写/改代码注释、Git Commit 消息、PR/Issue 描述、CHANGELOG 或简短技术说明，需要更清晰易读 | **仅加载** [工程文本轻量润色](references/dev-writing-helper.md)，**禁止加载**编剧、修辞或口播模块。 |
-| **2 档 · 文案与创作模式** | 故事、台本、口播稿、对白、书信、宣传语、公开 README 叙事文案的撰写、拆解与多轮润色 | 先读下方总纲，再按当前步骤从路由表**按需挑选 1–3 篇**参考文档。 |
+| **2 档 · 文案与创作模式** | 故事、台本、口播稿、对白、书信、宣传语、公开 README 叙事文案的撰写、拆解与多轮润色 | 先读下方总纲，再按当前步骤从路由表**按需挑选 1–3 篇**参考文档；跨阶段复合任务（如单轮同时要求脱敏、声韵、多版发散与自检）按阶段增量补读，避免为了硬卡篇数漏读关键边界或自检表。 |
 
 ### 按当前任务选读参考文档
 
@@ -41,14 +50,16 @@ metadata:
 
 ## 2. 六条跨体裁总纲
 
-1. **先分三类素材，再落第一笔**：把用户给的材料明确分成「可进正文」「仅作定调背景（说给 AI 听，绝不照搬）」「隐私/引战禁区」。永远不要把创作者私下解释情绪用的生活比喻直接贴进台词。
+1. **先分三类素材，再落第一笔**：把用户给的材料明确分成「可进正文」「仅作定调背景（说给 AI 听，绝不照搬）」「隐私/引战禁区」。绝不照搬私下解释情绪用的生活比喻，也绝不无中生有脑补温情关系或未明时空细节。
 2. **视角与身份不越位**：严格区分「说话者」「创作者/当事人」「观众」。不编造雇佣身份、人际关系或装不知情的感叹；虚拟角色/代述者不冒领非本人创作的作品归属。
 3. **语域统一，克制优于堆砌**：写实困境段绝不突然念古诗或甩网游黑话（如 `彩蛋`、`奇遇`、`伏笔`）；意象宁缺毋滥，高浓度母题全篇只落在最配得上的高潮点一次。
 4. **因果饱满处果断断尾**：前句情绪与因果已经蓄满时直接收笔留白，不画蛇添足解释“于是他离开了”“后来他被救了”。
 5. **给多方案就给真差异，锁锚点就一字不改**：出多版时必须在结构、节奏、修辞或落点上真正分化，严禁同骨架换皮；用户确认保留的片段逐字锁定，不得顺手改写。
 6. **先自审，再交稿**：发给用户前必须完成下方 6 秒快检，把算术错误、时间矛盾、褒贬反噬、近距撞词与 AI 紫文拦截在自己手里。
 
-## 3. 交稿前 6 秒快检（每次输出必过）
+## 3. 交稿前 6 秒快检（仅 2 档创作/润色必过）
+
+> **作用域边界**：本节面向 **2 档**创作与润色输出；**1 档**工程文本辅助无需套用文学/口播快检，仅按 [dev-writing-helper.md](references/dev-writing-helper.md) 核验事实准确、边界约束、脱敏及仓库既有规范。高风险敏感叙述或多方案改稿在通过本 6 秒快检外，还须对照 [pitfalls-and-cases.md](references/pitfalls-and-cases.md) 的 10 项强制自检门禁逐条复核。
 
 - **主语与视角对不对？** 说话者有没有越权自夸、冒领作者身份、摆不合年龄的架子或替观众总结中心思想？
 - **隐私与公关稳不稳？** 有没有泄露具体亲属/纠纷/合作方靶子？有没有卖惨、凡尔赛、伸手党感或引战火药味？

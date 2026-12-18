@@ -2,7 +2,7 @@
 
 面向中文故事、台本、口播/配音稿、角色对白、书信与公开文案的 AI 编剧与润色技能（`ld-createstory-online`），同时为编码场景提供**按需单页加载**的代码注释与 Git Commit 人类可读性辅助。
 
-**源码版本 0.1.0** · [Agent 安装说明](skills/install.md) · [技能入口](skills/ld-createstory-online/SKILL.md) · [更新记录](CHANGELOG.md) · [English](README.en.md)
+**源码版本 0.1.1** · [Agent 安装说明](skills/install.md) · [技能入口](skills/ld-createstory-online/SKILL.md) · [更新记录](CHANGELOG.md) · [English](README.en.md)
 
 ---
 
@@ -36,7 +36,7 @@
 | 需求定调与边界 | 素材三分法（可说/仅背景/禁区）、隐私抽象层、视角红线、四反原则与时间压缩校准 | [intake-and-boundaries.md](skills/ld-createstory-online/references/intake-and-boundaries.md) |
 | 叙事与润色手法 | 留白断尾、因果即止、单点母题与轻词呼应、点面递进、语域统一、情感硬切、去油四斧 | [craft-and-techniques.md](skills/ld-createstory-online/references/craft-and-techniques.md) |
 | 体裁与口播声韵 | 五类体裁判断矩阵 + 口播/TTS 连读避雷、多音字分离、停顿外置与近距撞词扫描 | [genre-and-spoken-polish.md](skills/ld-createstory-online/references/genre-and-spoken-polish.md) |
-| 踩坑与对照案例 | 十大高频反模式、10 组脱敏 Before → After 演化案例与交稿前 10 项强制自检表 | [pitfalls-and-cases.md](skills/ld-createstory-online/references/pitfalls-and-cases.md) |
+| 踩坑与对照案例 | 十一大高频反模式（含无中生有/虚假美化）、10 组脱敏 Before → After 演化案例与交稿前 10 项强制自检表 | [pitfalls-and-cases.md](skills/ld-createstory-online/references/pitfalls-and-cases.md) |
 | 专业术语速查 | 30+ 编剧/修辞/口播/审稿诊断术语对照表，统一作者与 Agent 的沟通语言 | [glossary.md](skills/ld-createstory-online/references/glossary.md) |
 | 多轮共创协作 | 锚点锁定铁律、真差异多方案协议、主动提议删尾权、作者直觉负反馈解码表 | [collaboration-workflow.md](skills/ld-createstory-online/references/collaboration-workflow.md) |
 | 工程轻量写文 | 仅用于编码场景的注释意图表达与 Commit/PR 清晰度优化，服从仓库既有代码规范 | [dev-writing-helper.md](skills/ld-createstory-online/references/dev-writing-helper.md) |
