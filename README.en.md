@@ -2,7 +2,7 @@
 
 **`ld-createstory-online`** is a Chinese storytelling, scriptwriting, spoken/TTS monologue, character dialogue, and copy-polishing skill for AI Agents — paired with an **isolated lightweight writing helper** for human-readable code comments, Git commits, and PR descriptions.
 
-**Source version 0.1.0** · [中文首页](README.md) · [Skill Entry](skills/ld-createstory-online/SKILL.md) · [Installation Guide](skills/install.md) · [Changelog](CHANGELOG.md)
+**Source version 0.1.1** · [中文首页](README.md) · [Skill Entry](skills/ld-createstory-online/SKILL.md) · [Installation Guide](skills/install.md) · [Changelog](CHANGELOG.md)
 
 ---
 
@@ -21,7 +21,7 @@ The skill is split into three strict tiers so non-writing engineering work is ne
 - [intake-and-boundaries.md](skills/ld-createstory-online/references/intake-and-boundaries.md) — Three-tier material triage (speakable / background-only / off-limits), privacy anonymization, POV/lore fidelity, anti-flexing / anti-brigading / anti-preaching calibration, and temporal compression.
 - [craft-and-techniques.md](skills/ld-createstory-online/references/craft-and-techniques.md) — Strategic cut-off (negative space), stop-after-punchline, single-appearance motifs & light callbacks, point-to-surface elevation, register consistency, hard cuts, and removing AI purple prose.
 - [genre-and-spoken-polish.md](skills/ld-createstory-online/references/genre-and-spoken-polish.md) — Genre decision matrix plus spoken/TTS phonetic audits (diphthong slurring, polyphone separation, externalized pause cues, proximity word-collision checks).
-- [pitfalls-and-cases.md](skills/ld-createstory-online/references/pitfalls-and-cases.md) — Ten recurring AI writing anti-patterns, ten anonymized before→after evolutions, and a mandatory 10-point pre-delivery self-audit.
+- [pitfalls-and-cases.md](skills/ld-createstory-online/references/pitfalls-and-cases.md) — Eleven recurring AI writing anti-patterns (including fabrication/false idealization), ten anonymized before→after evolutions, and a mandatory 10-point pre-delivery self-audit.
 - [glossary.md](skills/ld-createstory-online/references/glossary.md) — Bilingual editorial, screenwriting, rhetorical, and spoken-copy terminology glossary.
 - [collaboration-workflow.md](skills/ld-createstory-online/references/collaboration-workflow.md) — Multi-round co-editing rules: verbatim anchor locking, truly differentiated multi-option generation, proactive trimming, and decoding author feedback.
 - [dev-writing-helper.md](skills/ld-createstory-online/references/dev-writing-helper.md) — Isolated engineering clarity guide for comments, commits, PRs, and changelogs (subordinate to repository code-style standards).

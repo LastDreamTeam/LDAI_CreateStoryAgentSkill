@@ -6,7 +6,14 @@
 
 先确认当前 Agent / Bot 宿主、操作系统、技能扫描目录、Python 3.10+ 与 Git。优先使用宿主原生技能管理器并保留其正常审批流程：
 
-- **Hermes**：先核当前版本帮助；支持仓库子目录安装时可执行 `hermes skills install LastDreamTeam/LDAI_CreateStoryAgentSkill/skills/ld-createstory-online`，随后验证已登记路径与配套参考目录齐全。
+- **Hermes**：先核当前版本帮助；可直接用原生管理器预览、安装与安全审计完整子目录（含 `references/`、`assets/`、`scripts/`）：
+  ```sh
+  hermes skills inspect LastDreamTeam/LDAI_CreateStoryAgentSkill/skills/ld-createstory-online
+  hermes skills install --yes LastDreamTeam/LDAI_CreateStoryAgentSkill/skills/ld-createstory-online
+  hermes skills list
+  hermes skills audit
+  ```
+  原生管理器安装后 `maintain.py show` 会报告 `backend: "host-managed-or-copy"`，后续更新与卸载统一由 `hermes skills update` / `hermes skills uninstall --yes ld-createstory-online` 办理；若改用下方 Git 克隆加符号链接方式接入本地 `skills/` 目录，则 `backend` 为 `"git"`。
 - **DSH / DSBot**：将完整仓库克隆至当前 profile 受控的技能源目录，将 `skills/ld-createstory-online` 注册或链接到技能扫描路径。
 - **Codex / Cursor / Claude Code / Antigravity**：按宿主技能目录规范接入完整的 `skills/ld-createstory-online` 目录（**不要只复制单份 `SKILL.md`**，否则将缺失所有按需加载参考与维护脚本）。
 
