@@ -46,6 +46,20 @@ class SkillContractTest(unittest.TestCase):
         self.assertIn("description:", frontmatter)
         self.assertNotIn("<", frontmatter, "frontmatter 不得包含尖括号")
         self.assertNotIn(">", frontmatter, "frontmatter 不得包含尖括号")
+        # Google: 确认 platforms 与 tags 使用 YAML 块列表而非行内方括号，避免 Hermes inspect 富文本解析吞字。
+        self.assertNotIn("platforms: [", frontmatter, "platforms 应使用 YAML 块列表格式")
+        self.assertNotIn("tags: [", frontmatter, "tags 应使用 YAML 块列表格式")
+        self.assertIn("仅 2 档创作/润色必过", skill_md, "SKILL.md 须明确 6 秒快检不误伤 1 档工程场景")
+        self.assertIn("冲突仲裁铁律", skill_md, "SKILL.md 须包含规则冲突优先级仲裁")
+        self.assertIn("严禁把案例里的特定意象", skill_md, "SKILL.md 须包含跨题材反过拟合红线")
+
+        pitfalls_md = (SKILL_DIR / "references" / "pitfalls-and-cases.md").read_text(encoding="utf-8")
+        self.assertIn("**P11**", pitfalls_md, "pitfalls-and-cases.md 应包含 P11 无中生有与虚假美化条目")
+        self.assertIn("反过拟合红线", pitfalls_md, "pitfalls-and-cases.md 应包含反过拟合红线提示")
+
+        workflow_md = (SKILL_DIR / "references" / "collaboration-workflow.md").read_text(encoding="utf-8")
+        self.assertIn("【本句约束账本", workflow_md, "collaboration-workflow.md 应提供可直接套用的约束账本模板")
+        self.assertIn("两轮停滞主动破局", workflow_md, "collaboration-workflow.md 应包含两轮停滞硬触发器")
 
         for ref in EXPECTED_REFS:
             ref_path = SKILL_DIR / "references" / ref
