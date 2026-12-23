@@ -55,11 +55,24 @@ class SkillContractTest(unittest.TestCase):
 
         pitfalls_md = (SKILL_DIR / "references" / "pitfalls-and-cases.md").read_text(encoding="utf-8")
         self.assertIn("**P11**", pitfalls_md, "pitfalls-and-cases.md 应包含 P11 无中生有与虚假美化条目")
+        self.assertIn("**P12**", pitfalls_md, "pitfalls-and-cases.md 应包含 P12 基础语文硬伤条目")
+        self.assertIn("**P13**", pitfalls_md, "pitfalls-and-cases.md 应包含 P13 过度压缩电报腔条目")
+        self.assertIn("12 项强制自检门禁", pitfalls_md, "pitfalls-and-cases.md 应包含 12 项强制自检门禁")
         self.assertIn("反过拟合红线", pitfalls_md, "pitfalls-and-cases.md 应包含反过拟合红线提示")
 
         workflow_md = (SKILL_DIR / "references" / "collaboration-workflow.md").read_text(encoding="utf-8")
         self.assertIn("【本句约束账本", workflow_md, "collaboration-workflow.md 应提供可直接套用的约束账本模板")
         self.assertIn("两轮停滞主动破局", workflow_md, "collaboration-workflow.md 应包含两轮停滞硬触发器")
+
+        intake_md = (SKILL_DIR / "references" / "intake-and-boundaries.md").read_text(encoding="utf-8")
+        self.assertIn("原话留档区", intake_md, "intake-and-boundaries.md 应明确原话留档不污染边界")
+
+        genre_md = (SKILL_DIR / "references" / "genre-and-spoken-polish.md").read_text(encoding="utf-8")
+        self.assertIn("七类跨题材快速定调矩阵", genre_md, "genre-and-spoken-polish.md 应包含七类跨题材定调矩阵")
+
+        dev_md = (SKILL_DIR / "references" / "dev-writing-helper.md").read_text(encoding="utf-8")
+        self.assertIn("一次顺读测试", dev_md, "dev-writing-helper.md 应包含一次顺读防电报腔规范")
+        self.assertIn("1 档交稿前 4 条硬门禁", dev_md, "dev-writing-helper.md 应包含 1 档硬门禁")
 
         for ref in EXPECTED_REFS:
             ref_path = SKILL_DIR / "references" / ref
